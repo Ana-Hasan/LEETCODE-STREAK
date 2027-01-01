@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1929-concatenation-of-array](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1991-find-the-middle-index-in-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0067-add-binary) |
+| [1929-concatenation-of-array](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1929-concatenation-of-array) |
 ## Depth-First Search
 |  |
 | ------- |
