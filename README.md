@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0367-valid-perfect-square) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Math
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/2778-sum-of-squares-of-special-elements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
