@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0217-contains-duplicate) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1796-second-largest-digit-in-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/0067-add-binary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/1796-second-largest-digit-in-a-string) |
 | [3280-convert-date-to-binary](https://github.com/Ana-Hasan/LEETCODE-STREAK/tree/master/3280-convert-date-to-binary) |
 ## Bit Manipulation
 |  |
